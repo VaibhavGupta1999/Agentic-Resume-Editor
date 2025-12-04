@@ -584,3 +584,4 @@ If you found this project helpful, please give it a star ⭐ on GitHub!
 ---
 
 **🎉 Ready to optimize your resume? Start the app and try it!**
+# Agentic-Resume-Editor
